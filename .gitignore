@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.pyc
+.DS_Store
+venv/
+output/*
+!output/.gitkeep
+*.mp4
+*.mov
